@@ -1,0 +1,59 @@
+﻿{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lourdes Hill Terminal",
+        "destinations": "Guisad, Quezon Hill",
+        "fare": "₱20.0",
+        "drop-off": "Dominican Hill Rd, Baguio, Benguet",
+        "route": "{\"type\":\"LineString\",\"coordinates\":[[120.59411806227769,16.41450276142247],[120.5944239453874,16.413876757496823],[120.58916068293576,16.41530533951189],[120.58657679885101,16.41369234039564],[120.58572819427337,16.419256816171412],[120.58662627615672,16.421805431813894],[120.58679253173142,16.422449123877314],[120.58700733410353,16.423147043902006]]}",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.59420532566858,
+          16.41468361582583
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Green Valley Terminal",
+        "destinations": "Balacbac, Irisan, Tuba",
+        "fare": "₱16.0",
+        "drop-off": "Shagem St, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.59349299718244,
+          16.413453662853282
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bakakeng Terminal",
+        "destinations": "Bakakeng, Kias, Scout Barrio",
+        "fare": "₱16.0",
+        "drop-off": "Perfecto St, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.59492046593972,
+          16.41317560516636
+        ]
+      }
+    }
+  ]
+}

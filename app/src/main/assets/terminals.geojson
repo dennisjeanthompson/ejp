@@ -1,0 +1,1481 @@
+﻿{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lourdes Hill Terminal",
+        "destinations": "Guisad, Quezon Hill",
+        "fare": "₱20.0",
+        "drop-off": "Dominican Hill Rd, Baguio, Benguet",
+        "route": "{\"type\":\"LineString\",\"coordinates\":[[120.59386094206695, 16.414578555472374],[120.59384166559698,16.413890715309037],[120.5897143832463,16.415362711341032],[120.58408990180197,16.412586585745046],[120.58261552985942,16.412548751468478],[120.58139815869589,16.410423780936767],[120.58478127590467,16.40776720044643],[120.58651582881242,16.40654743263417]]}",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.59420532566858,
+          16.41468361582583
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Green Valley Terminal",
+        "destinations": "Balacbac, Irisan, Tuba",
+        "fare": "₱16.0",
+        "drop-off": "Shagem St, Baguio, Benguet",
+        "route": "{\"type\":\"LineString\",\"coordinates\":[[120.59348082157487,16.413389185889898],[120.59420383385026,16.41288295728934],[120.59192902397558,16.41063067952706],[120.59427045427503,16.408368382286014],[120.59183355402223,16.408283610273855],[120.59368230850839,16.401447728377647],[120.57564175863752,16.38897733294141]]}",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.59349299718244,
+          16.413453662853282
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bakakeng Terminal",
+        "destinations": "Bakakeng, Kias, Scout Barrio",
+        "fare": "₱16.0",
+        "drop-off": "Perfecto St, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.59492046593972,
+          16.41317560516636
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Camp 1 Terminal",
+        "destinations": "Camp 1",
+        "fare": "₱12.0",
+        "drop-off": "Governor Pack Rd, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.59861074968461,
+          16.410069098739527
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mines View Terminal",
+        "destinations": "Mines View",
+        "fare": "₱12.0",
+        "drop-off": "Governor Pack Rd, Baguio, Benguet",
+        "route": "{\"type\":\"LineString\",\"coordinates\":[[120.59721440240673,16.411910961599162],[120.59708417821474,16.412357572132223],[120.59644922882751,16.411719778144928],[120.59809145295708,16.407265603079253],[120.59763877450877,16.404711653646956],[120.60009716072375,16.406099868203512],[120.6015256104152,16.405706428965743],[120.60084557462869,16.408191658216694],[120.6151267657628,16.41644028058117]]}",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.59824330755919,
+          16.40926792989083
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Scout Barrio Terminal",
+        "destinations": "Scout Bario",
+        "fare": "₱12.0",
+        "drop-off": "Governor Pack Rd, Baguio, Benguet",
+        "route": "{\"type\":\"LineString\",\"coordinates\":[[120.59450219202478,16.412649503774716],[120.59498603904103,16.41312660283519],[120.5981348148976,16.40735757462464],[120.59763198012809,16.40471914415518],[120.60009663889093,16.40610129037161],[120.60154432343364,16.405698706854224],[120.60598772902273,16.402979020489937],[120.61717871308224,16.3844401004082]]}",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.59824463941828,
+          16.409327977563578
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Itogon Terminal",
+        "destinations": "Itogon",
+        "fare": "₱12.0",
+        "drop-off": "Governor Pack Rd, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.59824463941828,
+          16.409396968484657
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PMA Kias Terminal",
+        "destinations": "PMA Kias",
+        "fare": "₱12.0",
+        "drop-off": "Governor Pack Rd, Baguio, Benguet",
+        "route": "{\"type\":\"LineString\",\"coordinates\":[[120.59434614526333,16.41250346730581],[120.59611516482767,16.412058735361228],[120.59805731996858,16.407126768544742],[120.59879676065077,16.40522967476076],[120.60102244588052,16.405711350252716],[120.63159464359279,16.364864131824305]]}",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.59824193568312,
+          16.40945239851125
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Camp 7 Terminal",
+        "destinations": "Camp 7",
+        "fare": "₱12.0",
+        "drop-off": "T. Claudio St, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.5966065826309,
+          16.411883797967718
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Maria Basa Terminal",
+        "destinations": "Maria Basa",
+        "fare": "₱12.0",
+        "drop-off": "T. Claudio St, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.59666828664183,
+          16.411995947229798
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Pacdal Liteng Terminal",
+        "destinations": "Pacdal Liteng",
+        "fare": "₱12.0",
+        "drop-off": "T. Claudio St, Baguio, Benguet",
+        "route": "{\"type\":\"LineString\",\"coordinates\":[[120.59677770692127,16.412064357320588],[120.59643856545972,16.411740620933074],[120.59808184084375,16.407176456491968],[120.59783605039502,16.404718293224676],[120.60093774950923,16.40581931869177],[120.60153135094163,16.405734179149533],[120.6016312570618,16.408788552578528],[120.60695175027291,16.413148491585716],[120.61646156468538,16.4181068496148]]}",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.59678195192544,
+          16.412062925230202
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Loakan Terminal",
+        "destinations": "Loakan",
+        "fare": "₱12.0",
+        "drop-off": "T. Claudio St, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.59693796123452,
+          16.41221000041716
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Navy Base Terminal",
+        "destinations": "Navy Base",
+        "fare": "₱12.0",
+        "drop-off": "T. Claudio St, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.59700914530515,
+          16.412273203934973
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Maria Basa Terminal",
+        "destinations": "Maria Basa",
+        "fare": "₱12.0",
+        "drop-off": "T. Claudio St, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.59712196786131,
+          16.412233805810416
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PNR & Hillside Terminal",
+        "destinations": "PNR/Hillside",
+        "fare": "₱12.0",
+        "drop-off": "Diego Silang St, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.5962419431554,
+          16.412841943000586
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Dagsian Terminal",
+        "destinations": "Dagsian",
+        "fare": "₱12.0",
+        "drop-off": "Diego Silang St, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.59660867799943,
+          16.412460454334038
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Camp 8/San Vicente/Poliwes Terminal",
+        "destinations": "Camp 8/San Vicente/Poliwes",
+        "fare": "₱12.0",
+        "drop-off": "Diego Silang St, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.59644581684012,
+          16.41253620046919
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PMA Kias Terminal",
+        "destinations": "PMA Kias",
+        "fare": "₱12.0",
+        "drop-off": "Perfecto St, Baguio, Benguet",
+        "route": "{\"type\":\"LineString\",\"coordinates\":[[120.59434614526333,16.41250346730581],[120.59611516482767,16.412058735361228],[120.59805731996858,16.407126768544742],[120.59879676065077,16.40522967476076],[120.60102244588052,16.405711350252716],[120.63159464359279,16.364864131824305]]}",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.5943495652117,
+          16.412503601557674
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Scout Barrio Terminal",
+        "destinations": "Scout Bario",
+        "fare": "₱12.0",
+        "drop-off": "Perfecto St, Baguio, Benguet",
+        "route": "{\"type\":\"LineString\",\"coordinates\":[[120.59450219202478,16.412649503774716],[120.59498603904103,16.41312660283519],[120.5981348148976,16.40735757462464],[120.59763198012809,16.40471914415518],[120.60009663889093,16.40610129037161],[120.60154432343364,16.405698706854224],[120.60598772902273,16.402979020489937],[120.61717871308224,16.3844401004082]]}",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.59450163069249,
+          16.412651381521144
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Greenwater Terminal",
+        "destinations": "Greenwater",
+        "fare": "₱12.0",
+        "drop-off": "Perfecto St, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.5945760613838,
+          16.412726099622972
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Campo Sioco Terminal",
+        "destinations": "Campo Sioco",
+        "fare": "₱12.0",
+        "drop-off": "Perfecto St, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.59479417770638,
+          16.41293751642094
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Gabriela Silang Terminal",
+        "destinations": "Gabriela Silang",
+        "fare": "₱12.0",
+        "drop-off": "Otek St, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.59443407344605,
+          16.41266946495155
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Military Cut-off Terminal",
+        "destinations": "Military Cut-off",
+        "fare": "₱12.0",
+        "drop-off": "Otek St, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.59439480193618,
+          16.41270812542355
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Crystal Cave Terminal",
+        "destinations": "Crystal Cave",
+        "fare": "₱12.0",
+        "drop-off": "Otek St, Baguio, Benguet",
+        "route": "{\"type\":\"LineString\",\"coordinates\":[[120.594091452454,16.412993067278407],[120.5926680610009,16.412188544888764],[120.59126139242733,16.410921668523173],[120.59188047565408,16.407385821214632],[120.5900978271244,16.40071617021694],[120.58235698132029,16.397285530641113],[120.57752965909037,16.398591039170682],[120.57497470518678,16.401374592869004]]}",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.59405011300925,
+          16.412969384696837
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "City Camp District Terminal",
+        "destinations": "City Camp",
+        "fare": "₱12.0",
+        "drop-off": "Otek St, Baguio, Benguet",
+        "route": "{\"type\":\"LineString\",\"coordinates\":[[120.5940406915102,16.413078176743],[120.59407216133371,16.412753661789225],[120.59248738326312,16.411924909780822],[120.59069874898842,16.411911302106986],[120.58896268695133,16.409596389950877],[120.59006696365998,16.40679599843753]]}",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.5940162380482,
+          16.413116739604106
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kitma Terminal",
+        "destinations": "Kitma",
+        "fare": "₱12.0",
+        "drop-off": "Otek St, Baguio, Benguet",
+        "route": "{\"type\":\"LineString\",\"coordinates\":[[120.59356614993504,16.41310595499084],[120.59411724444851,16.41276389541366],[120.59191824530677,16.41063826643824],[120.59163431746026,16.41093051021518],[120.59084732733504,16.410930032805013],[120.5936873971234,16.40142823203709],[120.58264227547602,16.397399196728685]]}",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.5935716507027,
+          16.413069288716684
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Irisan Terminal",
+        "destinations": "Irisan",
+        "fare": "₱12.0",
+        "drop-off": "Shagem St, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.5934496117028,
+          16.412974451697366
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bengao Terminal",
+        "destinations": "Bengao",
+        "fare": "₱12.0",
+        "drop-off": "Otek St, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.59337832798553,
+          16.41317710557641
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Camp Dangwa Terminal",
+        "destinations": "Camp Dangwa",
+        "fare": "₱12.0",
+        "drop-off": "Fernando G. Bautista Drive, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.59224772277162,
+          16.41330919974422
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Green Valley Sitio Saddle Cabuyao Terminal",
+        "destinations": "Green Valley Sitio Saddle Cabuyao",
+        "fare": "₱12.0",
+        "drop-off": "Shagem St, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.59352519397419,
+          16.413269020962105
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Badiwan Terminal",
+        "destinations": "Badiwan",
+        "fare": "₱12.0",
+        "drop-off": "Shagem St, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.59352430733719,
+          16.413311748653342
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Green Valley Terminal",
+        "destinations": "Green Valley",
+        "fare": "₱12.0",
+        "drop-off": "Shagem St, Baguio, Benguet",
+        "route": "{\"type\":\"LineString\",\"coordinates\":[[120.59348082157487,16.413389185889898],[120.59420383385026,16.41288295728934],[120.59192902397558,16.41063067952706],[120.59427045427503,16.408368382286014],[120.59183355402223,16.408283610273855],[120.59368230850839,16.401447728377647],[120.57564175863752,16.38897733294141]]}",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.59352504137314,
+          16.41335892479988
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Apugan Terminal",
+        "destinations": "Apugan",
+        "fare": "₱12.0",
+        "drop-off": "Shagem St, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.59352305006297,
+          16.413398119240412
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Balacbac Terminal",
+        "destinations": "Balacbac",
+        "fare": "₱12.0",
+        "drop-off": "Shagem St, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.59350737348535,
+          16.41363279400045
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Pinsao Pilot Project Terminal",
+        "destinations": "Pinsao Pilot Project",
+        "fare": "₱12.0",
+        "drop-off": "Upper Kayang St, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.5928763708593,
+          16.414582682792656
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "San Roque San Luis Terminal",
+        "destinations": "San Roque San Luis",
+        "fare": "₱12.0",
+        "drop-off": "Upper Kayang St, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.59301139778836,
+          16.414506026005384
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Saint Patrick NPC Terminal",
+        "destinations": "Saint Patrick NPC",
+        "fare": "₱12.0",
+        "drop-off": "Upper Kayang St, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.59307073149665,
+          16.41468461953859
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "San Carlos Heights Terminal",
+        "destinations": "San Carlos Heights",
+        "fare": "₱12.0",
+        "drop-off": "Upper Kayang St, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.59321678102918,
+          16.414680654535303
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tam-Awan Terminal",
+        "destinations": "Tam-Awan",
+        "fare": "₱12.0",
+        "drop-off": "Upper Kayang St, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.5935687314194,
+          16.41464942848306
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Quezon Hill Terminal",
+        "destinations": "Quezon Hill",
+        "fare": "₱12.0",
+        "drop-off": "Upper Kayang St, Baguio, Benguet",
+        "route": "{\"type\":\"LineString\",\"coordinates\":[[120.5935725035086,16.414836535445488],[120.59343161473095,16.41385189586356],[120.58954510146242,16.415380083695155],[120.58231322283063,16.41318483955459],[120.57741348837504,16.42216645865716],[120.57651174148413,16.425644248380436]]}",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.59357486641358,
+          16.41484055992892
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Long Long Terminal",
+        "destinations": "Long Long",
+        "fare": "₱12.0",
+        "drop-off": "Upper Kayang St, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.59276199463801,
+          16.414552717932537
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "San Carlos Terminal",
+        "destinations": "San Carlos",
+        "fare": "₱12.0",
+        "drop-off": "Upper Kayang St, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.5932828304351,
+          16.414609449933252
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fairview Terminal",
+        "destinations": "Fairview",
+        "fare": "₱12.0",
+        "drop-off": "Upper Kayang St, Baguio, Benguet",
+        "route": "{\"type\":\"LineString\",\"coordinates\":[[120.59361571938257,16.414567345288617],[120.5858463051726,16.413651526019336],[120.58113777260633,16.417189397696134],[120.58396600946747,16.41817949658]]}",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.593773141057,
+          16.414505136241402
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tacay Tam-Awan Terminal",
+        "destinations": "Tacay Tam-Awan",
+        "fare": "₱12.0",
+        "drop-off": "Shagem St, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.59341174655219,
+          16.41436018890127
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Quezon Hill Extension Terminal",
+        "destinations": "Quezon Hill Extension",
+        "fare": "₱12.0",
+        "drop-off": "Shagem St, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.593414043618,
+          16.41423903880515
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Upper Quezon Hill Terminal",
+        "destinations": "Upper Quezon Hill",
+        "fare": "₱12.0",
+        "drop-off": "Shagem St, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.59341256875081,
+          16.414114551866305
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Aurora Hill Terminal",
+        "destinations": "Aurora Hill",
+        "fare": "₱12.0",
+        "drop-off": "Magsaysay Avenue, Baguio, Benguet",
+        "route": "{\"type\":\"LineString\",\"coordinates\":[[120.59555551096975,16.414140517376552],[120.59493910862403,16.413179461538277],[120.59810809669,16.407299703461504],[120.60148932264042,16.40577569541574],[120.60076915824442,16.408068264115684],[120.59971121540798,16.410733415403513],[120.59926123096159,16.41192833046229],[120.59925964668491,16.413153361831405],[120.5994519338829,16.41461328201453],[120.59807883404653,16.419381357452366],[120.59914541340083,16.420443309319495]]}",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.5955916179962,
+          16.414135469119202
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Trancoville Terminal",
+        "destinations": "Trancoville",
+        "fare": "₱12.0",
+        "drop-off": "Magsaysay Avenue, Baguio, Benguet",
+        "route": "{\"type\":\"LineString\",\"coordinates\":[[120.5956034346965,16.414271222075797],[120.59480553309675,16.413324690371212],[120.59810632892498,16.407281832673988],[120.60020612335984,16.40795153367455],[120.60192065399559,16.409016802274337],[120.60299915106117,16.40926381331259],[120.59964989453658,16.41117568951732],[120.5992893855933,16.411959079288863],[120.59923026754655,16.413114326209268],[120.59805476594448,16.419362134704784],[120.59877527727986,16.419225698422878],[120.60095469175275,16.420898898967792]]}",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.59561787616593,
+          16.414268450812273
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Guisad Terminal",
+        "destinations": "Guisad Dominican",
+        "fare": "₱12.0",
+        "drop-off": "Lower Kayang St, Baguio, Benguet",
+        "route": "{\"type\":\"LineString\",\"coordinates\":[[120.59410956197434,16.41452014681461],[120.59346215098276,16.413874847119303],[120.58804069707475,16.414453287985012],[120.5869041088381,16.413406237906898],[120.58701766513616,16.423185520984887]]}",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.59411115668269,
+          16.414507357221794
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Beckel Terminal",
+        "destinations": "Beckel",
+        "fare": "₱12.0",
+        "drop-off": "Lakandula St, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.59603866743441,
+          16.41549837786532
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Itogon/Sangilo Terminal",
+        "destinations": "Itogon/Sangilo",
+        "fare": "₱12.0",
+        "drop-off": "Lakandula St, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.5962824016026,
+          16.415406968457717
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tuding Terminal",
+        "destinations": "Tuding",
+        "fare": "₱12.0",
+        "drop-off": "Lakandula St, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.5962824016026,
+          16.415406968457717
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ucab/Keystone Terminal",
+        "destinations": "Ucab/Keystone",
+        "fare": "₱12.0",
+        "drop-off": "Lakandula St, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.59650975237577,
+          16.415346248224523
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ampucao Terminal",
+        "destinations": "Ampucao",
+        "fare": "₱12.0",
+        "drop-off": "Lakandula St, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.5965829263917,
+          16.41532619356083
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Loakan Antamok Terminal",
+        "destinations": "Loakan Antamok",
+        "fare": "₱12.0",
+        "drop-off": "Lakandula St, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.59668101381192,
+          16.415298843364724
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Atok Mines Terminal",
+        "destinations": "Atok Mines", 
+        "fare": "₱12.0",
+        "drop-off": "Lakandula St, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.5967716102117,
+          16.41527154673227
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mines View Carantes Terminal",
+        "destinations": "Mines View Carantes", 
+        "fare": "₱12.0",
+        "drop-off": "Lakandula St, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.59595353441938,
+          16.41547305450807
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Camp 3 Terminal",
+        "destinations": "Camp 3", 
+        "fare": "₱12.0",
+        "drop-off": "Kalantiao St, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.59696500872735,
+          16.415992590482503
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sablan Terminal",
+        "destinations": "Sablan", 
+        "fare": "₱12.0",
+        "drop-off": "Otek St, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.59244308923002,
+          16.412573667407017
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Asin Road Terminal",
+        "destinations": "Asin Road", 
+        "fare": "₱12.0",
+        "drop-off": "Otek St, Baguio, Benguet",
+        "route": "{\"type\":\"LineString\",\"coordinates\":[[120.59222582963025,16.41219416661859],[120.59239640347596,16.413912175865136],[120.59096837509867,16.414927702570807],[120.57916756691321,16.412323083456158]]}",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.59226733426812,
+          16.412195980150017
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Nangalisan Terminal",
+        "destinations": "Nangalisan", 
+        "fare": "₱12.0",
+        "drop-off": "Otek St, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.59225743354096,
+          16.41211301474445
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Agoo Terminal",
+        "destinations": "Agoo", 
+        "fare": "₱12.0",
+        "drop-off": "Otek St, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.59227033718071,
+          16.411679290222523
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tuba Terminal",
+        "destinations": "Tuba", 
+        "fare": "₱12.0",
+        "drop-off": "Shagem St, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.59350276475686,
+          16.413564389831933
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Brookside Terminal",
+        "destinations": "Brookside", 
+        "fare": "₱12.0",
+        "drop-off": "Dagohoy St, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.59643925476354,
+          16.41696589723469
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ambiong Terminal",
+        "destinations": "Ambiong", 
+        "fare": "₱12.0",
+        "drop-off": "Dagohoy St, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.59666850293473,
+          16.416744505848683
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Holyghost/Honeymoon Terminal",
+        "destinations": "Holyghost/Honeymoon", 
+        "fare": "₱12.0",
+        "drop-off": "Dagohoy St, Baguio, Benguet",
+        "route": "{\"type\":\"LineString\",\"coordinates\":[[120.5961879207569,16.415806943131386],[120.59637486166167,16.417400106903173],[120.59765436989869,16.42002221830022],[120.59816917977179,16.419312322718838],[120.6002466046823,16.421437265774856],[120.6057068642557,16.41761679070231]]}",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.59663491960339,
+          16.416641973576745
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PNR-Hillside Terminal",
+        "destinations": "PNR-Hillside", 
+        "fare": "₱12.0",
+        "drop-off": "Marcoville St, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.60272947767044,
+          16.40536421862251
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Philex Mines Terminal",
+        "destinations": "Philex Mines", 
+        "fare": "₱12.0",
+        "drop-off": "Marcoville St, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.60270918339899,
+          16.405244828778066
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Rosario/Camp 1 Terminal",
+        "destinations": "Rosario/Camp 1", 
+        "fare": "₱12.0",
+        "drop-off": "Marcoville St, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.60268729080576,
+          16.40517657452959
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Camp 6 Terminal",
+        "destinations": "Camp 6", 
+        "fare": "₱12.0",
+        "drop-off": "Marcoville St, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.60268152853217,
+          16.405134144800428
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Dalicno Terminal",
+        "destinations": "Dalicno", 
+        "fare": "₱12.0",
+        "drop-off": "Marcoville St, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.60267798626859,
+          16.40512392340915
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Acupan Terminal",
+        "destinations": "Acupan", 
+        "fare": "₱12.0",
+        "drop-off": "Marcoville St, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6026756046449,
+          16.405118283245002
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ampucao Terminal",
+        "destinations": "Ampucao", 
+        "fare": "₱12.0",
+        "drop-off": "Marcoville St, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.60266881581924,
+          16.405108979752512
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Samoyao Terminal",
+        "destinations": "Samoyao", 
+        "fare": "₱12.0",
+        "drop-off": "Marcoville St, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.60266196932571,
+          16.405078023582547
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Beckel Terminal",
+        "destinations": "Beckel", 
+        "fare": "₱12.0",
+        "drop-off": "Happy Queen Rd, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.60141975461539,
+          16.412600343841802
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sangilo Terminal",
+        "destinations": "Sangilo", 
+        "fare": "₱12.0",
+        "drop-off": "Happy Queen Rd, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.60139114678594,
+          16.41262543377327
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tuding Terminal",
+        "destinations": "Tuding", 
+        "fare": "₱12.0",
+        "drop-off": "Happy Queen Rd, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.60136090422196,
+          16.4126489555818
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sabkil Terminal",
+        "destinations": "Sabkil", 
+        "fare": "₱12.0",
+        "drop-off": "Happy Queen Rd, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.60133801828994,
+          16.412667013337213
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Loakan Terminal",
+        "destinations": "Loakan", 
+        "fare": "₱12.0",
+        "drop-off": "Happy Queen Rd, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6013143146584,
+          16.41268347859969
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ucab Terminal",
+        "destinations": "Ucab", 
+        "fare": "₱12.0",
+        "drop-off": "Happy Queen Rd, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.60129388049444,
+          16.412697591680768
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Antamok Terminal",
+        "destinations": "Antamok", 
+        "fare": "₱12.0",
+        "drop-off": "Happy Queen Rd, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6012742636957,
+          16.41271405694073
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Gumatdang Terminal",
+        "destinations": "Gumatdang", 
+        "fare": "₱12.0",
+        "drop-off": "Happy Queen Rd, Baguio, Benguet",
+        "route": "",
+        "selected": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.60125219479869,
+          16.41273209031894
+        ]
+      }
+    }
+  ]
+}

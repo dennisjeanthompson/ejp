@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AuthInputLayoutStyle" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="colorPrimary">@color/blue_5</item>
+    </style>
+
+    <style name="CustomSearchResultsViewTheme" parent="Theme.ParaPo">
+        <item name="mapboxSearchSdkTheme">@style/MapboxSearchSdk.Theme.Light</item>
+    </style>
+
+    <style name="CustomSearchPlaceBottomSheetViewTheme" parent="Theme.ParaPo">
+        <item name="mapboxSearchSdkTheme">@style/CustomSearchSdkTheme</item>
+    </style>
+
+    <style name="CustomSearchSdkTheme" parent="MapboxSearchSdk.Theme.Light">
+        <item name="mapboxSearchSdkBackgroundSecondaryColor">#0075FF</item>
+    </style>
+</resources>
